@@ -1,4 +1,4 @@
-<h3 align="center">Professional librarian and technologist<br />Data Analysis, Transformation, Migration & Integration</h3>
+<h3 align="center">Professional librarian and technologist<br />Data analysis, transformation, migration, & integration</h3>
  <p align="center">
 
 - 📝 Check out some of the stuff I wrote on <a href="https://search.worldcat.org/search?q=au%3A%22banerjee%2C+kyle%22">WorldCat</a><br />
